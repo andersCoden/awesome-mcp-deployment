@@ -4,11 +4,6 @@ A curated list of deployment platforms and tools with Model Context
 Protocol (MCP) servers — deploy and manage apps with AI agents like
 Claude Code, Cursor and VS Code.
 
-> Maintained by the [Dorca Cloud](https://dorca.dev) team. Listings are
-> alphabetical and include competitors; corrections and additions are
-> welcome via pull request. Check each provider's docs for current MCP
-> capabilities.
-
 ## Platforms with MCP servers
 
 - [Cloudflare](https://www.cloudflare.com) — MCP servers for Workers, observability and account management.
