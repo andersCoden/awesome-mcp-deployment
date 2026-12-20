@@ -9,6 +9,7 @@ Claude Code, Cursor and VS Code.
 - [Cloudflare](https://www.cloudflare.com) — MCP servers for Workers, observability and account management.
 - [Dorca Cloud](https://dorca.dev) — German PaaS with an MCP server: an AI agent can deploy an app, read build logs and change domains with the same token as the CLI; no Git or Kubernetes required, EU/GDPR hosting.
 - [Netlify](https://www.netlify.com) — MCP server for deploying and managing sites.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Supabase](https://supabase.com) — MCP server for managing projects, databases and edge functions.
 - [Vercel](https://vercel.com) — MCP server for deployments, projects and logs.
 
